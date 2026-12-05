@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="320" viewBox="0 0 800 320" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" role="img" aria-label="npm downloads per week">
+<rect x="0.5" y="0.5" width="799" height="319" rx="6" fill="#ffffff" stroke="#d1d9e0"/>
+<text x="24" y="32" font-size="16" font-weight="600" fill="#1f2328">npm downloads per week</text>
+<text x="24" y="54" font-size="12" fill="#59636e">1,668 total · @trickstarcandina/discordjs-selfbot · updated 2026-12-04</text>
+<line x1="56" x2="776" y1="280" y2="280" stroke="#eff2f5"/>
+<text x="48" y="284" font-size="11" text-anchor="end" fill="#59636e">0</text>
+<line x1="56" x2="776" y1="212" y2="212" stroke="#eff2f5"/>
+<text x="48" y="216" font-size="11" text-anchor="end" fill="#59636e">200</text>
+<line x1="56" x2="776" y1="144" y2="144" stroke="#eff2f5"/>
+<text x="48" y="148" font-size="11" text-anchor="end" fill="#59636e">400</text>
+<line x1="56" x2="776" y1="76" y2="76" stroke="#eff2f5"/>
+<text x="48" y="80" font-size="11" text-anchor="end" fill="#59636e">600</text>
+<rect x="58.0" y="268.8" width="38.4" height="11.2" rx="2" fill="#cb3837"><title>2026-08-08 – 2026-08-14: 33</title></rect>
+<rect x="100.4" y="273.9" width="38.4" height="6.1" rx="2" fill="#cb3837"><title>2026-08-15 – 2026-08-21: 18</title></rect>
+<rect x="142.7" y="274.2" width="38.4" height="5.8" rx="2" fill="#cb3837"><title>2026-08-22 – 2026-08-28: 17</title></rect>
+<rect x="185.1" y="273.9" width="38.4" height="6.1" rx="2" fill="#cb3837"><title>2026-08-29 – 2026-09-04: 18</title></rect>
+<rect x="227.4" y="275.9" width="38.4" height="4.1" rx="2" fill="#cb3837"><title>2026-09-05 – 2026-09-11: 12</title></rect>
+<rect x="269.8" y="270.1" width="38.4" height="9.9" rx="2" fill="#cb3837"><title>2026-09-12 – 2026-09-18: 29</title></rect>
+<rect x="312.1" y="276.6" width="38.4" height="3.4" rx="2" fill="#cb3837"><title>2026-09-19 – 2026-09-25: 10</title></rect>
+<rect x="354.5" y="274.6" width="38.4" height="5.4" rx="2" fill="#cb3837"><title>2026-09-26 – 2026-10-02: 16</title></rect>
+<rect x="396.8" y="271.2" width="38.4" height="8.8" rx="2" fill="#cb3837"><title>2026-10-03 – 2026-10-09: 26</title></rect>
+<rect x="439.2" y="275.9" width="38.4" height="4.1" rx="2" fill="#cb3837"><title>2026-10-10 – 2026-10-16: 12</title></rect>
+<rect x="481.5" y="272.9" width="38.4" height="7.1" rx="2" fill="#cb3837"><title>2026-10-17 – 2026-10-23: 21</title></rect>
+<rect x="523.9" y="200.1" width="38.4" height="79.9" rx="2" fill="#cb3837"><title>2026-10-24 – 2026-10-30: 235</title></rect>
+<rect x="566.2" y="139.2" width="38.4" height="140.8" rx="2" fill="#cb3837"><title>2026-10-31 – 2026-11-06: 414</title></rect>
+<rect x="608.6" y="243.6" width="38.4" height="36.4" rx="2" fill="#cb3837"><title>2026-11-07 – 2026-11-13: 107</title></rect>
+<rect x="650.9" y="211.0" width="38.4" height="69.0" rx="2" fill="#cb3837"><title>2026-11-14 – 2026-11-20: 203</title></rect>
+<rect x="693.3" y="244.0" width="38.4" height="36.0" rx="2" fill="#cb3837"><title>2026-11-21 – 2026-11-27: 106</title></rect>
+<rect x="735.6" y="255.2" width="38.4" height="24.8" rx="2" fill="#cb3837"><title>2026-11-28 – 2026-12-04: 73</title></rect>
+<line x1="201.21008403361344" x2="201.21008403361344" y1="280" y2="284" stroke="#59636e"/>
+<text x="201.21008403361344" y="298" font-size="11" text-anchor="middle" fill="#59636e">Sep</text>
+<line x1="382.7226890756302" x2="382.7226890756302" y1="280" y2="284" stroke="#59636e"/>
+<text x="382.7226890756302" y="298" font-size="11" text-anchor="middle" fill="#59636e">Oct</text>
+<line x1="570.2857142857143" x2="570.2857142857143" y1="280" y2="284" stroke="#59636e"/>
+<text x="570.2857142857143" y="298" font-size="11" text-anchor="middle" fill="#59636e">Nov</text>
+<line x1="751.7983193277311" x2="751.7983193277311" y1="280" y2="284" stroke="#59636e"/>
+<text x="751.7983193277311" y="298" font-size="11" text-anchor="middle" fill="#59636e">Dec</text>
+<line x1="56" x2="776" y1="280" y2="280" stroke="#d1d9e0"/>
+<line x1="56" x2="56" y1="70" y2="280" stroke="#5865f2" stroke-dasharray="3 3"/>
+<text x="60" y="70" font-size="11" font-weight="600" text-anchor="start" fill="#5865f2">v0.2.0</text>
+<line x1="56" x2="56" y1="70" y2="280" stroke="#5865f2" stroke-dasharray="3 3"/>
+<text x="60" y="83" font-size="11" font-weight="600" text-anchor="start" fill="#5865f2">v0.2.1</text>
+<line x1="540.0336134453783" x2="540.0336134453783" y1="70" y2="280" stroke="#5865f2" stroke-dasharray="3 3"/>
+<text x="544.0336134453783" y="70" font-size="11" font-weight="600" text-anchor="start" fill="#5865f2">v0.3.0</text>
+<line x1="588.436974789916" x2="588.436974789916" y1="70" y2="280" stroke="#5865f2" stroke-dasharray="3 3"/>
+<text x="592.436974789916" y="83" font-size="11" font-weight="600" text-anchor="start" fill="#5865f2">v0.4.0</text>
+<line x1="594.4873949579832" x2="594.4873949579832" y1="70" y2="280" stroke="#5865f2" stroke-dasharray="3 3"/>
+<line x1="661.0420168067227" x2="661.0420168067227" y1="70" y2="280" stroke="#5865f2" stroke-dasharray="3 3"/>
+<text x="665.0420168067227" y="70" font-size="11" font-weight="600" text-anchor="start" fill="#5865f2">v0.5.0</text>
+</svg>
