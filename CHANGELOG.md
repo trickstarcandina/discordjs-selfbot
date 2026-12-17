@@ -3,6 +3,17 @@
 Every entry below was found by running the library against a real Discord account,
 not by reading code. Where a claim is not proven, it says so.
 
+## 0.5.1
+
+### Security
+
+- `ws` now requires `^8.22.3`. Versions 8.0.0 to 8.22.2 are open to
+  [GHSA-37g9-w4hg-h9qr](https://github.com/advisories/GHSA-37g9-w4hg-h9qr), a
+  memory-exhaustion DoS through unbounded automatic pong responses. `0.5.0`
+  allowed them through `^8.22.0`. Found by `npm audit`, not on a live account.
+- Dev dependencies in the lockfile refreshed (`cross-spawn`, `minimatch`,
+  `semver`) to clear their advisories. Nothing published depends on them.
+
 ## 0.5.0
 
 The web client identity now matches what the Discord web client sends, as
